@@ -15,6 +15,7 @@ Here is a copy the [template file](https://github.com/iMagooo/SteamBot/blob/mast
 "Admins":["234567"],
 "ApiKey":"Steam API Key goes here!",
 "mainLog":"syslog.log",
+"DeleteFriends":"true",
 "AutoCraftWeapons":"true",
 "DeleteCrates":"true",
 "DeleteCrateExclusions":[10,20,30,40,50,60],
@@ -46,6 +47,8 @@ These configuration options are global to the entire SteamBot application as opp
 `ApiKey`: The API key you have been assigned by Valve. If you do not have one, it can be requested from Valve at their [Web API Key](http://steamcommunity.com/dev/apikey) page. **This is required and the bot(s) will not work without an API Key**. The API Key should be a string in quotes.
 
 `mainLog`: The log containing runtime information for all bots. This is independent of the logs for each Bot.
+
+`DeleteFriends`: If set to true, collecting bots will delete all of their Steam friends upon successful login.
 
 `AutoCraftWeapons`: Determines whether or not weapons are smelted to metal.
 
